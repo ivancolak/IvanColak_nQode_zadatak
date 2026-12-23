@@ -3,18 +3,19 @@
 Plan: [PLAN.md](PLAN.md)
 
 **Deadline:** 2026-12-23 22:00
-**Current phase:** implementation, step 1 done
+**Current phase:** implementation, step 2 done
 
 ## Steps
 
 - [x] 1. Project setup
-- [ ] 2. Input loading
+- [x] 2. Input loading
 - [ ] 3. AI analysis
 - [ ] 4. Policy engine
 - [ ] 5. Command line and output
 - [ ] 6. Result review and committed `results.csv`
 - [ ] 7. README
 - [ ] Submission: public repository, final commit pushed, form sent
+- [ ] After submission: discuss and delete the API key, and why graders do not need it
 
 ## Needed before the full run
 

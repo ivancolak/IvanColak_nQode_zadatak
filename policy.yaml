@@ -1,0 +1,13 @@
+# Expense policy limits. All amounts are in the currency below.
+currency: EUR
+
+# Rule 1: meals
+meal_limit: 30
+client_meal_limit: 80  # requires the client's name
+
+# Rule 3: accommodation
+accommodation_limit_per_night: 120
+
+# Rule 4: amounts up to and including the threshold need no manual review
+review_threshold: 200
+review_threshold_categories: [equipment, software, services]
