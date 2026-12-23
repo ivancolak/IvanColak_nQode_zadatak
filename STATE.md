@@ -3,7 +3,7 @@
 Plan: [PLAN.md](PLAN.md)
 
 **Deadline:** 2026-12-23 22:00
-**Current phase:** implementation, step 4 done
+**Current phase:** implementation, step 5 done
 
 ## Steps
 
@@ -11,7 +11,7 @@ Plan: [PLAN.md](PLAN.md)
 - [x] 2. Input loading
 - [x] 3. AI analysis
 - [x] 4. Policy engine
-- [ ] 5. Command line and output
+- [x] 5. Command line and output
 - [ ] 6. Result review and committed `results.csv`
 - [ ] 7. README
 - [ ] Submission: public repository, final commit pushed, form sent
@@ -32,3 +32,5 @@ Plan: [PLAN.md](PLAN.md)
   `gemini-3.5-flash-lite`, so that exact version is used.
 - The AI analysis was tried on 12 varied claims. All facts and judgments were correct, and two
   real HTTP 503 errors were retried successfully.
+- First full run: 40 rows (22 approved, 12 manual review, 6 rejected) in about 2.5 minutes.
+  `results.csv` is committed after the review in step 6.

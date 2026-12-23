@@ -22,6 +22,10 @@ class AIServiceError(Exception):
     """The AI model did not return a usable answer."""
 
 
+class AIConfigurationError(Exception):
+    """The API key or model is wrong, so every request would fail."""
+
+
 class RateLimiter:
     """Spaces requests evenly, so no one-minute window can exceed the limit."""
 
@@ -63,6 +67,8 @@ class GeminiClient:
             try:
                 return self._request(instructions, content, schema)
             except (errors.APIError, httpx2.TransportError, ValidationError) as error:
+                if _is_configuration_error(error):
+                    raise AIConfigurationError(str(error)) from error
                 if not _is_temporary(error):
                     raise AIServiceError(f"AI request failed: {error}") from error
                 if attempt == MAX_ATTEMPTS:
@@ -103,3 +109,9 @@ def _is_temporary(error: Exception) -> bool:
         # An exhausted daily quota is also a 429, but waiting a minute does not help.
         return error.code in RETRYABLE_STATUS_CODES and "PerDay" not in str(error)
     return True  # Network failure or a malformed answer.
+
+
+def _is_configuration_error(error: Exception) -> bool:
+    return isinstance(error, errors.APIError) and (
+        error.code in {401, 403, 404} or "API_KEY_INVALID" in str(error)
+    )
