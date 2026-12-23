@@ -15,13 +15,11 @@ Requires Python 3.12+ (tested on 3.13) and a free Gemini API key from
 ```bash
 # Windows (PowerShell)
 python -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+.venv\Scripts\python -m pip install -r requirements.txt
 
 # macOS / Linux
 python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+.venv/bin/python -m pip install -r requirements.txt
 ```
 
 **2. Set the API key:** copy `.env.example` to `.env` and fill in `GEMINI_API_KEY=your_key`.
@@ -30,11 +28,15 @@ Git ignores `.env`.
 **3. Run**
 
 ```bash
-python -m expense_pipeline
+# Windows (PowerShell)
+.venv\Scripts\python -m expense_pipeline
+
+# macOS / Linux
+.venv/bin/python -m expense_pipeline
 ```
 
 This takes about 4 minutes because requests are paced for the free tier, and it overwrites
-`results.csv`. Run the tests with `pytest`; they need no API key.
+`results.csv`. To run the tests, use `-m pytest` in place of `-m expense_pipeline`; they need no API key.
 
 ## AI model
 
