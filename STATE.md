@@ -3,13 +3,13 @@
 Plan: [PLAN.md](PLAN.md)
 
 **Deadline:** 2026-12-23 22:00
-**Current phase:** implementation, step 2 done
+**Current phase:** implementation, step 3 done
 
 ## Steps
 
 - [x] 1. Project setup
 - [x] 2. Input loading
-- [ ] 3. AI analysis
+- [x] 3. AI analysis
 - [ ] 4. Policy engine
 - [ ] 5. Command line and output
 - [ ] 6. Result review and committed `results.csv`
@@ -30,3 +30,5 @@ Plan: [PLAN.md](PLAN.md)
   detected by content.
 - `gemini-flash-lite-latest` exists only in the `v1beta` API and currently resolves to
   `gemini-3.5-flash-lite`, so that exact version is used.
+- The AI analysis was tried on 12 varied claims. All facts and judgments were correct, and two
+  real HTTP 503 errors were retried successfully.
