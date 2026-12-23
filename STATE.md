@@ -1,0 +1,31 @@
+# State
+
+Plan: [PLAN.md](PLAN.md)
+
+**Deadline:** 2026-12-23 22:00
+**Current phase:** implementation, step 1 done
+
+## Steps
+
+- [x] 1. Project setup
+- [ ] 2. Input loading
+- [ ] 3. AI analysis
+- [ ] 4. Policy engine
+- [ ] 5. Command line and output
+- [ ] 6. Result review and committed `results.csv`
+- [ ] 7. README
+- [ ] Submission: public repository, final commit pushed, form sent
+
+## Needed before the full run
+
+- [x] Plan approved
+- [x] Gemini API key in `.env`
+- [x] Empty public GitHub repository
+
+## Findings
+
+- 40 claims and 40 PDFs, each one page with a text layer; all amounts are in EUR.
+- The data contains duplicates submitted under different file names, so duplicates must be
+  detected by content.
+- `gemini-flash-lite-latest` exists only in the `v1beta` API and currently resolves to
+  `gemini-3.5-flash-lite`, so that exact version is used.

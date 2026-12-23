@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Cached AI responses
+.cache/
+
+# Assignment text (not ours to publish)
+nQode Practical Assignment.pdf
