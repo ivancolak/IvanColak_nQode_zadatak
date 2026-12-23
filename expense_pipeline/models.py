@@ -102,3 +102,13 @@ class DocumentAnalysis(BaseModel):
     description_match: DescriptionMatch
     business_purpose_reason: str
     business_purpose: BusinessPurpose
+
+
+class ClaimResult(BaseModel):
+    """One row of results.csv."""
+
+    id: int
+    category: Category
+    amount_eur: Decimal
+    decision: Decision
+    reasoning: str

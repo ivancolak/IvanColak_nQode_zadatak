@@ -39,11 +39,13 @@ No agent framework, database or web UI: they add complexity without improving th
 
 Checked in this order; the first matching group decides.
 
-1. **MANUAL_REVIEW, required by policy:** duplicate document (every copy), credit note.
+1. **MANUAL_REVIEW, required by policy or unreliable amounts:** duplicate document (every
+   copy), credit note, non-EUR currency, inconsistent or failed AI output. Amounts come first
+   so that an extraction error can never cause a rejection.
 2. **REJECTED, clear violation:** alcohol, personal expense, amount mismatch, meal or
    nightly accommodation limit exceeded, document contradicts the description.
 3. **MANUAL_REVIEW, needs a person:** equipment/software/services over 200 EUR, unclear
-   or doubtful business purpose, non-EUR currency, inconsistent or failed AI output.
+   or doubtful business purpose.
 4. **APPROVED:** everything else.
 
 Interpretations of points the policy leaves open:

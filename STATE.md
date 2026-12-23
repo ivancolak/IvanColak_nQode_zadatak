@@ -3,14 +3,14 @@
 Plan: [PLAN.md](PLAN.md)
 
 **Deadline:** 2026-12-23 22:00
-**Current phase:** implementation, step 3 done
+**Current phase:** implementation, step 4 done
 
 ## Steps
 
 - [x] 1. Project setup
 - [x] 2. Input loading
 - [x] 3. AI analysis
-- [ ] 4. Policy engine
+- [x] 4. Policy engine
 - [ ] 5. Command line and output
 - [ ] 6. Result review and committed `results.csv`
 - [ ] 7. README
