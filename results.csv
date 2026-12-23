@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"Alcohol is not reimbursed: Draft beer 0.5 l, Plum brandy 0.03 l. The claim mentions lunch, but the receipt shows only alcoholic drinks."
+2,software,480.00,MANUAL_REVIEW,The software expense of 480.00 EUR is above the 200.00 EUR automatic approval limit. The reviewer should check whether the purchase was needed and authorised.
+3,accommodation,110.00,APPROVED,"The room costs 110.00 EUR per night, within the limit of 120.00 EUR per night. Conference attendance and overnight stay are evident work-related travel."
+4,meal,60.00,APPROVED,The meal total of 60.00 EUR is within the 80.00 EUR limit for a meal with a client (Omega Ltd). The receipt shows a business lunch with a client.
+5,services,150.00,APPROVED,The services expense of 150.00 EUR is within the 200.00 EUR automatic approval limit. Renting a conference room for a presentation has an evident work-related use.
+6,meal,25.00,APPROVED,The meal total of 25.00 EUR is within the 30.00 EUR meal limit. The purchase of a workday meal is evident from the receipt.
+7,software,80.00,APPROVED,The software expense of 80.00 EUR is within the 200.00 EUR automatic approval limit. The software purchase is for project management and has an evident work-related use.
+8,meal,18.00,MANUAL_REVIEW,"The same document (Kod Lale Restaurant, No. 33311/2026) was also submitted in claim #23. The reviewer should check which claim is valid, so the expense is paid only once."
+9,meal,95.00,REJECTED,The meal total of 95.00 EUR exceeds the 80.00 EUR limit for a meal with a client (Delta Ltd).
+10,equipment,90.00,REJECTED,"Personal expenses are not reimbursed: Wireless game controller, Video game, sports simulation. The claim states a headset for online meetings was bought, but the document shows a game controller and a video game."
+11,services,60.00,MANUAL_REVIEW,The claim description is too vague to determine a work-related use. The reviewer should check with the employee what the expense was for and that it was work-related.
+12,equipment,200.00,APPROVED,The equipment expense of 200.00 EUR is within the 200.00 EUR automatic approval limit. The purchase of computer peripherals is evident and standard for office work.
+13,transport,10.00,REJECTED,The claimed amount of 30.00 EUR does not match the document total of 10.00 EUR.
+14,software,49.00,APPROVED,The software expense of 49.00 EUR is within the 200.00 EUR automatic approval limit. The purchase of a digital icon pack license is evident as a work tool for design tasks.
+15,equipment,-20.00,MANUAL_REVIEW,This is a credit note for -20.00 EUR. The reviewer should check whether the original purchase was reimbursed and the refund must be deducted.
+16,accommodation,115.00,APPROVED,"The room costs 115.00 EUR per night, within the limit of 120.00 EUR per night. The claim states the accommodation was for a trade fair in Vienna."
+17,accommodation,140.00,APPROVED,"The room costs 110.00 EUR per night, within the limit of 120.00 EUR per night. The trip and related expenses are evident from the business travel details."
+18,equipment,450.00,MANUAL_REVIEW,The equipment expense of 450.00 EUR is above the 200.00 EUR automatic approval limit. The reviewer should check whether the purchase was needed and authorised.
+19,meal,24.80,APPROVED,The meal total of 24.80 EUR is within the 80.00 EUR limit for a meal with a client (Muller GmbH). The claim states a client lunch and the receipt shows daytime meal items at a café.
+20,transport,14.00,APPROVED,The transport expense of 14.00 EUR matches the claim. The description states a meeting and the document shows a daytime taxi ride.
+21,services,40.00,MANUAL_REVIEW,"The same document (Print Studio Plus, No. 32782/2026) was also submitted in claim #25. The reviewer should check which claim is valid, so the expense is paid only once."
+22,accommodation,300.00,REJECTED,"The room costs 150.00 EUR per night, which exceeds the limit of 120.00 EUR per night."
+23,meal,18.00,MANUAL_REVIEW,"The same document (Kod Lale Restaurant, No. 33311/2026) was also submitted in claim #8. The reviewer should check which claim is valid, so the expense is paid only once."
+24,transport,9.00,APPROVED,"Public transport is always approved, and the claim matches the 9.00 EUR document."
+25,services,40.00,MANUAL_REVIEW,"The same document (Print Studio Plus, No. 32782/2026) was also submitted in claim #21. The reviewer should check which claim is valid, so the expense is paid only once."
+26,services,150.00,APPROVED,The services expense of 150.00 EUR is within the 200.00 EUR automatic approval limit. The purchase of a professional course and a technical book has a clear work-related purpose.
+27,services,100.00,APPROVED,The services expense of 100.00 EUR is within the 200.00 EUR automatic approval limit. Contract translation is a professional service for business use.
+28,meal,40.00,REJECTED,The meal total of 40.00 EUR exceeds the 30.00 EUR meal limit.
+29,other,45.00,MANUAL_REVIEW,The description and receipt do not indicate what was purchased or its work-related purpose. The reviewer should check with the employee what the expense was for and that it was work-related.
+30,equipment,530.00,MANUAL_REVIEW,The equipment expense of 530.00 EUR is above the 200.00 EUR automatic approval limit. The reviewer should check whether the purchase was needed and authorised.
+31,services,35.00,APPROVED,The services expense of 35.00 EUR is within the 200.00 EUR automatic approval limit. The claim and invoice indicate a workday coworking space rental.
+32,transport,12.00,APPROVED,"Public transport is always approved, and the claim matches the 12.00 EUR document."
+33,transport,12.00,MANUAL_REVIEW,"The claim states a business meeting, but a taxi ride at 03:10 on a Saturday morning makes this purpose doubtful. The reviewer should check with the employee what the expense was for and that it was work-related."
+34,equipment,150.00,APPROVED,The equipment expense of 150.00 EUR is within the 200.00 EUR automatic approval limit. The purchase of a computer monitor for work is a clear professional expense.
+35,software,-12.00,MANUAL_REVIEW,This is a credit note for -12.00 EUR. The reviewer should check whether the original purchase was reimbursed and the refund must be deducted.
+36,services,120.00,APPROVED,The services expense of 120.00 EUR is within the 200.00 EUR automatic approval limit. The purchase of a workshop room rental for a team workshop indicates a clear work-related purpose.
+37,transport,59.90,APPROVED,"Public transport is always approved, and the claim matches the 59.90 EUR document."
+38,software,12.00,APPROVED,The software expense of 12.00 EUR is within the 200.00 EUR automatic approval limit. The invoice is for a professional software subscription.
+39,transport,30.00,APPROVED,"Public transport is always approved, and the claim matches the 30.00 EUR document."
+40,meal,6.00,APPROVED,The meal total of 6.00 EUR is within the 30.00 EUR meal limit. The purchase of morning food items during a business trip indicates a standard workday meal.

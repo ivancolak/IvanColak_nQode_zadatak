@@ -3,7 +3,7 @@
 Plan: [PLAN.md](PLAN.md)
 
 **Deadline:** 2026-12-23 22:00
-**Current phase:** implementation, step 5 done
+**Current phase:** implementation, step 6 done
 
 ## Steps
 
@@ -12,7 +12,7 @@ Plan: [PLAN.md](PLAN.md)
 - [x] 3. AI analysis
 - [x] 4. Policy engine
 - [x] 5. Command line and output
-- [ ] 6. Result review and committed `results.csv`
+- [x] 6. Result review and committed `results.csv`
 - [ ] 7. README
 - [ ] Submission: public repository, final commit pushed, form sent
 - [ ] After submission: discuss and delete the API key, and why graders do not need it
@@ -34,3 +34,8 @@ Plan: [PLAN.md](PLAN.md)
   real HTTP 503 errors were retried successfully.
 - First full run: 40 rows (22 approved, 12 manual review, 6 rejected) in about 2.5 minutes.
   `results.csv` is committed after the review in step 6.
+- Repeating the run without the cache exposed one unstable result: a vague description was once
+  treated as contradicting its document (rejected instead of manual review). The prompt now
+  says that a vague claim cannot contradict a document. Afterwards two independent full runs
+  gave the same 40 categories, amounts and decisions, all matching a check against the
+  documents, and five difficult claims were stable in five repeats each.

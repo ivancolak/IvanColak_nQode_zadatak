@@ -34,9 +34,11 @@ use, such as entertainment, toys or gifts for oneself. Ordinary meals are not pe
 client_name: the specific client named in the claim description, otherwise null.
 
 description_match: compare what was claimed with what was bought.
-- contradicts: the document shows something materially different from the claim
-- matches: everything else, including spelling mistakes, vague descriptions and extra related
-  items. Ignore differences in amount; they are checked separately.
+- contradicts: only when the claim names something specific and the document shows a materially
+  different thing instead
+- matches: everything else, including spelling mistakes and extra related items. A vague or
+  generic claim names nothing specific, so it cannot contradict any document; its vagueness
+  belongs under business_purpose. Ignore differences in amount; they are checked separately.
 
 business_purpose: judge the claim description together with the document.
 - clear: a reader understands what was bought and a work-related use is stated or evident.
